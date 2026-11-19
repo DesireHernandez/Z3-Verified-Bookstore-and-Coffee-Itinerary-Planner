@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "pandas": "^0.0.3",
+    "pytest": "^1.0.0",
+    "requests": "^0.3.0",
+    "z3-solver": "^5.4.1"
+  }
+}

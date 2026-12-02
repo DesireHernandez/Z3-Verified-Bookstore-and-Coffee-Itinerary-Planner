@@ -304,3 +304,18 @@ tests/test_timeutils.py::test_round_trip            PASSED
 No failures on the first run. Key result for the report: two separate code paths (check mode and solve mode) agree on what a valid plan is.
 
 ---
+
+## 11. LLM loop
+
+### Files added
+- `planner/llm_client.py`: `NRPClient` (OpenAI-compatible NRP endpoint) and `MockLLM` (canned replies for offline tests)
+- `planner/prompts.py` plus `prompts/parser.txt` and `prompts/proposer.txt`: system prompts kept as editable text files
+- `planner/loop.py`: parse request, propose, verify, feed back violations, repair, Z3 fallback
+- `planner/__main__.py`: CLI (`python -m planner "..."`)
+- `tests/test_loop.py`: 6 tests using the mock LLM (no API calls)
+
+### Result
+
+40 passed (4 data, 6 loop, 5 synthesizer, 4 timeutils, 2 travel data, 19 verifier)
+
+---

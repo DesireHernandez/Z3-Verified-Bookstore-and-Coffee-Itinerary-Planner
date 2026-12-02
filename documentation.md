@@ -273,3 +273,34 @@ tests/test_timeutils.py::test_round_trip            PASSED
 29 passed
 
 ---
+
+## 10. Z3 fallback scheduler (solve mode)
+
+### Files added
+- `planner/synthesizer.py`: `synthesize(venues, travel_minutes, constraints)` builds a valid plan with Z3
+- `tests/test_synthesizer.py`
+
+### How it works
+- Venue choice, arrival, and departure for each stop are **free Z3 variables**; the rules are the same ones the verifier uses, grouped by kind (opening, duration, travel, budget, diet, counts, distinct, window).
+- **Stage 1:** feasibility check with each rule group tracked. If `unsat`, the unsat core names which groups conflict and these are returned as plain-English reasons (for example "the budget is too low for the requested stops").
+- **Stage 2:** `Optimize` minimizes the finish time so plans are tidy.
+- Each stop's stay is exactly the minimum visit time for its venue type.
+- Variable names were made descriptive on request (`chosen_venue`, `arrival`, `departure`, `rule_groups`, ...) so others can read the code.
+
+### Tests
+
+| Test | What it checks |
+|---|---|
+| `test_synthesized_plan_passes_verifier` | A plan built by Z3 is accepted by the independent verifier |
+| `test_vegan_gluten_free_picks_the_only_matching_cafe` | Diet filter picks `ca_004` |
+| `test_avoids_venues_closed_on_monday` | `bk_001` and `bk_003` are never chosen on Monday |
+| `test_impossible_budget_explains_why` | No plan; reasons mention the budget |
+| `test_impossible_deadline_returns_no_plan` | No plan; reasons are non-empty |
+
+### Result
+```
+5 passed (34 total across the suite)
+```
+No failures on the first run. Key result for the report: two separate code paths (check mode and solve mode) agree on what a valid plan is.
+
+---

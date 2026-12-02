@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data you can regenerate (add only if I don't want these in the repo)
+# data/raw/
+
+# Evaluation (add only if it's output I don't want to commit)
+# eval/results/

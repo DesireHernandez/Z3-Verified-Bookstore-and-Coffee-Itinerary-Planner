@@ -24,6 +24,11 @@ REQUESTS = [
     # Deliberately impossible requests: the right answer is an explanation, not a plan
     "Saturday, two bookstores and a coffee shop, under $5, done by 5pm",
     "Saturday, three bookstores and two coffee shops, done by 11am, under $100",
+    # Showing that the loop in planner/loop.py can fix a plan that violates constraints
+    "Saturday, start at 11am, two bookstores and a coffee shop, under $40, done by 2pm",
+    "Sunday, two bookstores and a vegan gluten-free coffee shop, under $25, between 9am and 1pm",
+    "Friday, one bookstore and one coffee shop, under $12, start at 3pm, done by 6pm",
+    "Monday, three bookstores, under $30, done by 4pm",
 ]
 
 RESULTS_DIR = Path(__file__).resolve().parent / "results"

@@ -1,0 +1,17 @@
+request,parse_ok,llm_only_valid,loop_valid_llm_plan,iterations,final_source,final_valid,z3_alone_valid,z3_alone_reasons,most_common_violation,seconds
+"Saturday, two bookstores and a coffee shop, under $40, done by 5pm",True,True,True,1,llm,True,True,,,40.9
+"Sunday, one bookstore and one coffee shop, under $25, between 10am and 3pm",True,True,True,1,llm,True,True,,,19.1
+"Monday, two bookstores and a coffee shop, under $40, done by 5pm",True,True,True,1,llm,True,True,,,14.4
+"Saturday, two bookstores and a vegan coffee shop, under $50, done by 4pm",True,True,True,1,llm,True,True,,,49.3
+"Saturday, one bookstore and a vegan gluten-free coffee shop, under $30, done by 1pm",True,True,True,1,llm,True,True,,,12.0
+"Friday, three bookstores and one coffee shop, under $60, done by 6pm",True,True,True,1,llm,True,True,,,23.4
+"Saturday, two bookstores and two coffee shops, under $45, done by 3pm",True,True,True,1,llm,True,True,,,23.1
+"Sunday, one bookstore and one gluten-free coffee shop, under $20, start at 9am, done by noon",True,True,True,1,llm,True,True,,,24.1
+"Tuesday, one bookstore and one coffee shop, under $20, done by 2pm",True,True,True,1,llm,True,True,,,14.6
+"Saturday, start at 1pm, one bookstore and one coffee shop, under $30, done by 5pm",True,True,True,1,llm,True,True,,,21.6
+"Saturday, two bookstores and a coffee shop, under $5, done by 5pm",True,False,False,4,none,False,False,the budget is too low for the requested stops; no combination of venues is open at workable times that day; there are not enough different venues; the requested number of bookstores and cafes cannot be met,"count_bookstore, count_cafe",84.3
+"Saturday, three bookstores and two coffee shops, done by 11am, under $100",True,False,False,4,none,False,False,the requested number of bookstores and cafes cannot be met; no combination of venues is open at workable times that day; the start time and deadline leave too little time for the requested stops; there are not enough different venues; the minimum visit times do not fit; travel times between venues do not fit the schedule,invalid_plan_format,138.0
+"Saturday, start at 11am, two bookstores and a coffee shop, under $40, done by 2pm",True,True,True,1,llm,True,True,,,13.9
+"Sunday, two bookstores and a vegan gluten-free coffee shop, under $25, between 9am and 1pm",True,True,True,1,llm,True,True,,,27.6
+"Friday, one bookstore and one coffee shop, under $12, start at 3pm, done by 6pm",True,True,True,1,llm,True,True,,,26.7
+"Monday, three bookstores, under $30, done by 4pm",True,True,True,1,llm,True,True,,,18.0

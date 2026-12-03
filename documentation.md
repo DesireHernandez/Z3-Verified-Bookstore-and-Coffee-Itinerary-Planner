@@ -319,3 +319,26 @@ No failures on the first run. Key result for the report: two separate code paths
 40 passed (4 data, 6 loop, 5 synthesizer, 4 timeutils, 2 travel data, 19 verifier)
 
 ---
+
+## 12. First real run and the `$` quoting bug
+
+### Problems found
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| `budget: 0.0` and "$0.00" violations | PowerShell expanded `$40` inside double quotes to an empty string, so the model received "under , done by 5pm" | Use single quotes for requests containing `$` |
+| `finish_reason=length`, `content: None` | `qwen3-small` writes its reasoning first and used the whole 3000-token cap | Raised `max_tokens`; reasoning is much shorter once the prompt is correct |
+| `ReadTimeout` after 60 s | Long prompt plus long reasoning | Timeout raised to 180 s; a failed call now counts as one failed iteration instead of crashing |
+| Parser accepted a $0 budget | No sanity check on parsed constraints | `parse_request` rejects budget <= 0, empty requests, and inverted time windows, and retries with the error message |
+
+### Result
+Request: *Saturday in Orange County, two bookstores and a coffee shop, under $40, done by 5pm*
+
+- Parsed: `day=sat, bookstores=2, cafes=1, budget=39.99, 09:00-17:00`
+- Iteration 1: plan verified OK by Z3
+- Plan: CedarHouse Coffee 9:00-9:30, Arvida Book Co. 9:39-10:09, Beach Town Books 10:45-11:15 (cost $12)
+- Hand-checked against the data: hours, travel times (9 and 36 min), and cost all agree with the verifier
+
+Lesson for the report: input to the LLM can be silently corrupted before it arrives. Checking the model's parsed constraints (as Z3 checks its plan) made the problem visible instead of producing a wrong plan.
+
+---

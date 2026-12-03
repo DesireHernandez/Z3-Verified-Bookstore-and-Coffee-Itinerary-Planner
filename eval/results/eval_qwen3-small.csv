@@ -1,0 +1,13 @@
+request,parse_ok,llm_only_valid,loop_valid_llm_plan,iterations,final_source,final_valid,z3_alone_valid,z3_alone_reasons,most_common_violation,seconds
+"Saturday, two bookstores and a coffee shop, under $40, done by 5pm",True,True,True,1,llm,True,True,,,14.6
+"Sunday, one bookstore and one coffee shop, under $25, between 10am and 3pm",True,True,True,1,llm,True,True,,,15.4
+"Monday, two bookstores and a coffee shop, under $40, done by 5pm",True,True,True,1,llm,True,True,,,17.3
+"Saturday, two bookstores and a vegan coffee shop, under $50, done by 4pm",True,True,True,1,llm,True,True,,,14.1
+"Saturday, one bookstore and a vegan gluten-free coffee shop, under $30, done by 1pm",True,True,True,1,llm,True,True,,,22.9
+"Friday, three bookstores and one coffee shop, under $60, done by 6pm",True,True,True,1,llm,True,True,,,19.4
+"Saturday, two bookstores and two coffee shops, under $45, done by 3pm",True,True,True,1,llm,True,True,,,25.2
+"Sunday, one bookstore and one gluten-free coffee shop, under $20, start at 9am, done by noon",True,True,True,1,llm,True,True,,,26.8
+"Tuesday, one bookstore and one coffee shop, under $20, done by 2pm",True,True,True,1,llm,True,True,,,10.4
+"Saturday, start at 1pm, one bookstore and one coffee shop, under $30, done by 5pm",True,True,True,1,llm,True,True,,,22.7
+"Saturday, two bookstores and a coffee shop, under $5, done by 5pm",True,False,False,4,none,False,False,the requested number of bookstores and cafes cannot be met; the budget is too low for the requested stops; there are not enough different venues; no combination of venues is open at workable times that day,invalid_plan_format,147.4
+"Saturday, three bookstores and two coffee shops, done by 11am, under $100",True,False,False,4,none,False,False,there are not enough different venues; travel times between venues do not fit the schedule; the minimum visit times do not fit; no combination of venues is open at workable times that day; the start time and deadline leave too little time for the requested stops; the requested number of bookstores and cafes cannot be met,invalid_plan_format,135.3

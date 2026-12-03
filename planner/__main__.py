@@ -13,7 +13,13 @@ def main() -> None:
     request_text = " ".join(sys.argv[1:]) or input("Describe your day: ")
     venues, travel = load_venues(), load_travel()
 
-    result = run_loop(NRPClient(), request_text, venues, travel)
+    try:
+        result = run_loop(NRPClient(), request_text, venues, travel)
+    except ValueError as error:
+        print(f"Could not understand the request: {error}")
+        return
+
+    print("\nParsed request:", result.constraints.model_dump() if result.constraints else None)
 
     for record in result.iterations:
         print(f"\n--- Iteration {record.iteration} ---")

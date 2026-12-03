@@ -38,7 +38,7 @@ def extract_json(text: str) -> dict:
     return json.loads(text[start : end + 1])
 
 
-def parse_request(llm: LLMClient, request_text: str, max_attempts: int = 2) -> UserConstraints:
+def parse_request(llm: LLMClient, request_text: str, max_attempts: int = 3) -> UserConstraints:
     last_error = ""
     for _ in range(max_attempts):
         prompt = request_text if not last_error else (
@@ -47,7 +47,15 @@ def parse_request(llm: LLMClient, request_text: str, max_attempts: int = 2) -> U
         try:
             data = extract_json(llm.complete(PARSE_SYSTEM_PROMPT, prompt))
             constraints = UserConstraints(**data)
-            return constraints.model_copy(update={"day": constraints.day.lower()[:3]})
+            constraints = constraints.model_copy(update={"day": constraints.day.lower()[:3]})
+
+            if constraints.budget <= 0:
+                raise ValueError("no budget amount was found in the request (budget must be greater than 0)")
+            if constraints.num_bookstores + constraints.num_cafes == 0:
+                raise ValueError("at least one bookstore or cafe must be requested")
+            if constraints.end_by <= constraints.start_after:
+                raise ValueError("end_by must be later than start_after")
+            return constraints
         except (ValueError, ValidationError, TypeError) as error:
             last_error = str(error)[:300]
     raise ValueError(f"could not parse the request: {last_error}")
@@ -105,7 +113,12 @@ def run_loop(
                 f"PROBLEMS FOUND BY THE VERIFIER:\n{feedback}\n\nReturn a corrected plan."
             )
 
-        previous_reply = llm.complete(PROPOSE_SYSTEM_PROMPT, prompt)
+        try:
+            previous_reply = llm.complete(PROPOSE_SYSTEM_PROMPT, prompt)
+        except Exception as error:      # timeout, rate limit, network problem
+            iterations.append(IterationRecord(iteration, None, f"LLM call failed: {str(error)[:150]}"))
+            continue
+
         try:
             plan = Plan(**extract_json(previous_reply))
         except (ValueError, ValidationError, TypeError) as error:

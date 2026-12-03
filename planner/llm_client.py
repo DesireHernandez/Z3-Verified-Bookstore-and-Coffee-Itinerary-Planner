@@ -13,11 +13,12 @@ class NRPClient:
         from openai import OpenAI   # imported here so tests do not need the package
 
         self.client = OpenAI(
-            api_key=api_key or os.environ["NRP_API_KEY"],
-            base_url=base_url or os.environ["NRP_BASE_URL"],
-            timeout=60,
+            api_key=(api_key or os.environ["NRP_API_KEY"]).strip(),
+            base_url=(base_url or os.environ["NRP_BASE_URL"]).strip(),
+            timeout=180,          # seconds per call (was 60)
+            max_retries=1,
         )
-        self.model = model or os.environ["NRP_MODEL"]
+        self.model = (model or os.environ["NRP_MODEL"]).strip()
 
     def complete(self, system_prompt: str, user_prompt: str) -> str:
         response = self.client.chat.completions.create(
@@ -27,8 +28,18 @@ class NRPClient:
                 {"role": "user", "content": user_prompt},
             ],
             temperature=0.2,
+            max_tokens=3000,      # cap so the model cannot reason forever
         )
-        return response.choices[0].message.content or ""
+        choice = response.choices[0]
+        message = choice.message
+        if os.environ.get("DEBUG_LLM"):
+            print(f"\n[DEBUG] model={self.model} finish_reason={choice.finish_reason}")
+            print("[DEBUG] content:", repr(message.content)[:1500])
+            extra = getattr(message, "model_extra", None) or {}
+            for key in ("reasoning_content", "reasoning"):
+                if extra.get(key):
+                    print(f"[DEBUG] {key}:", repr(extra[key])[:500])
+        return message.content or ""
 
 
 class MockLLM:

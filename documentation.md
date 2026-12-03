@@ -342,3 +342,45 @@ Request: *Saturday in Orange County, two bookstores and a coffee shop, under $40
 Lesson for the report: input to the LLM can be silently corrupted before it arrives. Checking the model's parsed constraints (as Z3 checks its plan) made the problem visible instead of producing a wrong plan.
 
 ---
+
+## 13. Second evaluation run (gemma-small-e4b, 16 requests)
+
+16 requests: the original 12 plus 4 tighter ones. Output: `eval/results/eval_gemma-small-e4b.csv`.
+
+| Metric | Result |
+|---|---|
+| Requests parsed | 16/16 |
+| LLM-only valid on first try | 13/16 |
+| LLM + Z3 repair loop valid | 14/16 |
+| Final valid (loop + fallback) | 14/16 |
+| Z3 alone valid | 14/16 |
+
+All 14 feasible requests ended with a verified plan; the 2 impossible requests got the correct "impossible" verdict.
+
+Findings:
+- First case where the repair loop mattered: the Friday 3-bookstore request. The first plan had a visit crossing Lido Village Books' midday closure; Z3 flagged the opening-hours rule and the next plan was valid (confirm in the CSV: `iterations = 2`).
+- The first plan for the 3-bookstore + 2-cafe-by-11am request used 5-minute visits (minimum-visit violation).
+- On impossible requests the model resubmitted invalid plans; its reasoning recognized the impossibility but the JSON-only format left no way to say so. Z3 returned explanations.
+- The difference between LLM-only (13/16) and the loop (14/16) is one request, so the sample is too small for a general claim.
+- Not directly comparable with the qwen3-small run (12 requests).
+
+---
+
+## 14. Model comparison (16 requests, same list)
+
+| | qwen3-small | gemma-small-e4b |
+|---|---|---|
+| Requests parsed | 16/16 | 16/16 |
+| LLM-only valid on first try | 14/16 | 13/16 |
+| LLM + Z3 loop valid | 14/16 | 14/16 |
+| Final valid (loop + fallback) | 14/16 | 14/16 |
+| Z3 alone valid | 14/16 | 14/16 |
+
+14 requests feasible, 2 impossible (both models gave the correct "impossible" verdict through the fallback's reasons).
+
+Findings:
+- The larger model needed no repair; the smaller model needed one repair, which brought it to the same final result.
+- Z3 alone matches the full pipeline on this dataset; the LLM's contribution is parsing natural language and flexibility, the solver's is the guarantee.
+- Differences are one request, so no strong claim; single run per model, and LLM output varies between runs.
+
+---

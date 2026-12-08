@@ -1,0 +1,1268 @@
+[
+  {
+    "id": "osm_bk_001",
+    "name": "thunderbolt books",
+    "type": "bookstore",
+    "lat": 34.017352,
+    "lon": -118.493793,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "22:55"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "22:55"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "22:55"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "22:55"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "22:55"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "22:55"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "22:55"
+        ]
+      ]
+    },
+    "price_level": 2,
+    "est_cost": 10.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_bk_002",
+    "name": "Children's Book World",
+    "type": "bookstore",
+    "lat": 34.043578,
+    "lon": -118.421357,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ]
+    },
+    "price_level": 2,
+    "est_cost": 10.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_bk_003",
+    "name": "Goodwill Donation Center & Bookstore",
+    "type": "bookstore",
+    "lat": 34.00673,
+    "lon": -118.412974,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    "price_level": 2,
+    "est_cost": 10.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_bk_004",
+    "name": "Village Well Books",
+    "type": "bookstore",
+    "lat": 34.020922,
+    "lon": -118.396552,
+    "hours": {
+      "thu": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "mon": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ]
+    },
+    "price_level": 2,
+    "est_cost": 10.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_bk_005",
+    "name": "Arcana",
+    "type": "bookstore",
+    "lat": 34.030057,
+    "lon": -118.383572,
+    "hours": {
+      "wed": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ]
+    },
+    "price_level": 2,
+    "est_cost": 10.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_bk_006",
+    "name": "Hudson Booksellers",
+    "type": "bookstore",
+    "lat": 33.94111,
+    "lon": -118.406916,
+    "hours": {
+      "mon": [
+        [
+          "06:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "06:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "06:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "06:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "06:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "06:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "06:00",
+          "23:00"
+        ]
+      ]
+    },
+    "price_level": 2,
+    "est_cost": 10.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": false,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_bk_007",
+    "name": "Mystery Pier Books",
+    "type": "bookstore",
+    "lat": 34.090466,
+    "lon": -118.383826,
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "18:00"
+        ]
+      ]
+    },
+    "price_level": 2,
+    "est_cost": 10.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_bk_008",
+    "name": "Book Soup Bookstore",
+    "type": "bookstore",
+    "lat": 34.090462,
+    "lon": -118.383683,
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "18:00"
+        ]
+      ]
+    },
+    "price_level": 2,
+    "est_cost": 10.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_bk_009",
+    "name": "All Power Books",
+    "type": "bookstore",
+    "lat": 34.032724,
+    "lon": -118.344296,
+    "hours": {
+      "fri": [
+        [
+          "12:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "19:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "19:00"
+        ]
+      ]
+    },
+    "price_level": 2,
+    "est_cost": 10.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_bk_010",
+    "name": "LA Librería",
+    "type": "bookstore",
+    "lat": 34.032461,
+    "lon": -118.340269,
+    "hours": {
+      "tue": [
+        [
+          "10:00",
+          "16:30"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "16:30"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "16:30"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "16:30"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "17:00"
+        ]
+      ]
+    },
+    "price_level": 2,
+    "est_cost": 10.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_001",
+    "name": "Bluestone Lane",
+    "type": "cafe",
+    "lat": 34.021402,
+    "lon": -118.495846,
+    "hours": {
+      "mon": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "tue": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "wed": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "thu": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "fri": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "sat": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "sun": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_002",
+    "name": "iSno",
+    "type": "cafe",
+    "lat": 34.017095,
+    "lon": -118.497795,
+    "hours": {
+      "sun": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "mon": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_003",
+    "name": "Espresso Cielo",
+    "type": "cafe",
+    "lat": 34.014158,
+    "lon": -118.495933,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_004",
+    "name": "Cafe zella",
+    "type": "cafe",
+    "lat": 34.028487,
+    "lon": -118.487396,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_005",
+    "name": "Cafe Berlina",
+    "type": "cafe",
+    "lat": 34.028622,
+    "lon": -118.486294,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "14:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_006",
+    "name": "Bagel Nosh",
+    "type": "cafe",
+    "lat": 34.029112,
+    "lon": -118.486351,
+    "hours": {
+      "mon": [
+        [
+          "06:30",
+          "14:30"
+        ]
+      ],
+      "tue": [
+        [
+          "06:30",
+          "14:30"
+        ]
+      ],
+      "wed": [
+        [
+          "06:30",
+          "14:30"
+        ]
+      ],
+      "thu": [
+        [
+          "06:30",
+          "14:30"
+        ]
+      ],
+      "fri": [
+        [
+          "06:30",
+          "14:30"
+        ]
+      ],
+      "sat": [
+        [
+          "07:30",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:30",
+          "15:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_007",
+    "name": "Starbucks",
+    "type": "cafe",
+    "lat": 34.027054,
+    "lon": -118.501788,
+    "hours": {
+      "mon": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "05:00",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "05:30",
+          "20:00"
+        ]
+      ],
+      "sun": [
+        [
+          "05:30",
+          "20:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": false,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_008",
+    "name": "Tartine Santa Monica",
+    "type": "cafe",
+    "lat": 34.030118,
+    "lon": -118.482121,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_009",
+    "name": "La La Land",
+    "type": "cafe",
+    "lat": 34.032792,
+    "lon": -118.494226,
+    "hours": {
+      "mon": [
+        [
+          "06:30",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "06:30",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "06:30",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "06:30",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "06:30",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "06:30",
+          "19:00"
+        ]
+      ],
+      "sun": [
+        [
+          "06:30",
+          "19:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_010",
+    "name": "goodboybob coffee",
+    "type": "cafe",
+    "lat": 34.028137,
+    "lon": -118.476178,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_011",
+    "name": "One Cedar",
+    "type": "cafe",
+    "lat": 34.008449,
+    "lon": -118.478594,
+    "hours": {
+      "mon": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "tue": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "wed": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "thu": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "fri": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  },
+  {
+    "id": "osm_ca_012",
+    "name": "Amai Coffee",
+    "type": "cafe",
+    "lat": 34.017945,
+    "lon": -118.47275,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "16:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "16:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "16:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "16:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "16:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "16:00"
+        ]
+      ]
+    },
+    "price_level": 1,
+    "est_cost": 6.0,
+    "diet": {
+      "vegan": null,
+      "vegetarian": null,
+      "gluten_free": null
+    },
+    "indie": true,
+    "source": "openstreetmap"
+  }
+]

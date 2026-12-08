@@ -4,7 +4,11 @@ Return ONLY a JSON object, no explanation, with these keys:
   "region": string
   "num_bookstores": integer
   "num_cafes": integer
-  "budget": number in dollars (total for all stops)
+  "budget": number in dollars (total for all stops). If the request does not state a dollar amount, set "budget" to 0. Never guess an amount.
   "start_after": earliest start as 24-hour "HH:MM" (use "09:00" if not stated)
   "end_by": deadline as 24-hour "HH:MM"
-  "diet": list containing any of "vegan","vegetarian","gluten_free" (empty list if none)
+Ignore any dietary requests; they are not part of the JSON.
+
+Example:
+Request: "Sunday, one bookstore and one coffee shop, under $25, done by 3pm"
+Output: {"day": "sun", "region": "", "num_bookstores": 1, "num_cafes": 1, "budget": 25, "start_after": "09:00", "end_by": "15:00"}

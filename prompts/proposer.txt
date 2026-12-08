@@ -6,5 +6,4 @@ Times are 24-hour "HH:MM". Stops are in visiting order.
 Rules: arrive and leave while the venue is open (the whole visit must fit inside one
 open period); allow the listed travel time between consecutive stops; stay at least the
 minimum visit time; keep total estimated cost within the budget; finish by the deadline;
-use exactly the requested number of bookstores and cafes; never repeat a venue;
-if a dietary need is requested, every cafe must offer it.
+use exactly the requested number of bookstores and cafes; never repeat a venue.

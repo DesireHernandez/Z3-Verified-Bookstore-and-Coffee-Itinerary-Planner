@@ -47,7 +47,7 @@ def parse_request(llm: LLMClient, request_text: str, max_attempts: int = 3) -> U
         try:
             data = extract_json(llm.complete(PARSE_SYSTEM_PROMPT, prompt))
             constraints = UserConstraints(**data)
-            constraints = constraints.model_copy(update={"day": constraints.day.lower()[:3]})
+            constraints = constraints.model_copy(update={"day": constraints.day.lower()[:3], "diet": []})
 
             if constraints.budget <= 0:
                 raise ValueError("no budget amount was found in the request (budget must be greater than 0)")
@@ -69,15 +69,16 @@ def describe_venues(venues: dict[str, Venue], constraints: UserConstraints, trav
         if not intervals:
             continue
         periods = ", ".join(f"{to_clock(s)}-{to_clock(e)}" for s, e in intervals)
-        diet = [name for name, ok in venue.diet.items() if ok is True]
         lines.append(
             f"- {venue.id} | {venue.name} | {venue.type} | open {periods} | "
-            f"est. cost ${venue.est_cost:.2f} | diet: {', '.join(diet) or 'none confirmed'}"
+            f"est. cost ${venue.est_cost:.2f}"
         )
+
+    open_ids = {venue.id for venue in venues.values() if venue.hours.get(constraints.day)}
     lines.append("\nTRAVEL TIMES (minutes, same both directions):")
     shown = set()
     for (from_id, to_id), minutes in sorted(travel.items()):
-        if (to_id, from_id) not in shown and from_id in venues and to_id in venues:
+        if (to_id, from_id) not in shown and from_id in open_ids and to_id in open_ids:
             lines.append(f"- {from_id} <-> {to_id}: {minutes}")
             shown.add((from_id, to_id))
     return "\n".join(lines)
@@ -97,7 +98,7 @@ def run_loop(
         f"Parsed: day={constraints.day}, bookstores={constraints.num_bookstores}, "
         f"cafes={constraints.num_cafes}, budget=${constraints.budget}, "
         f"start no earlier than {to_clock(constraints.start_after)}, "
-        f"finish by {to_clock(constraints.end_by)}, diet={constraints.diet or 'none'}, "
+        f"finish by {to_clock(constraints.end_by)}, "
         f"minimum visit {constraints.min_visit} minutes."
     )
 

@@ -13,8 +13,9 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Data you can regenerate (add only if I don't want these in the repo)
-# data/raw/
+# Data you can regenerate
+data/raw/
+data/processed/
 
 # Evaluation (add only if it's output I don't want to commit)
 # eval/results/
